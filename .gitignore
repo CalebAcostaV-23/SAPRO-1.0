@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment & secrets
+.env
+server/.env
+server/data/passwords.json
+
+# Builds & logs
+client/dist/
+*.log
+server/server.log
+client/typescript_errors.txt
+
+# Uploads (keep directory placeholder only)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
